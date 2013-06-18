@@ -4,7 +4,7 @@
 | Device | Documentation | Works with noble on | Notes/issues | npm module | Sponsored/supplied by |
 | ------ | ------------- | ---------------- | ------------ | ---------- | --------------------- |
 | [TI SensorTag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/index.shtml?INTC=SensorTag&HQS=sensortag) | [User Guide](http://processors.wiki.ti.com/index.php/SensorTag_User_Guide) | OS X, Linux | | [npm](https://npmjs.org/package/sensortag), [src](https://github.com/sandeepmistry/node-sensortag) | [@sandeepmistry](https://github.com/sandeepmistry) |
-| 
+| [RoboSmart Light Bulb](http://www.indiegogo.com/projects/robosmart-light-bulb-the-intelligent-wireless-led-bulb) | [Supplied by manufacturer](mailto:support@smarthome-labs.com) | OS X, Linux | Still has undocumented services/characteristics| [npm](https://npmjs.org/package/robosmart), [src](https://github.com/sandeepmistry/node-robosmart) | [@mrose17](https://github.com/mrose17) | 
 
 # Bluetooth 4.0 USB Adapters
 
