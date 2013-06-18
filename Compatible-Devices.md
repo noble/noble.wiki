@@ -1,4 +1,5 @@
-# 
+---
+# BLE Devices 
 
 | Device | Documentation | Works with noble on | Notes/issues | npm module | Sponsored/supplied by |
 | ------ | ------------- | ------------------- | ------------ | ---------- | --------------------- |
@@ -7,6 +8,7 @@
 | [BlueClick Bluetooth Bulb](http://www.bluebulb.com) | None (reverse engineered from app by [@sandeepmistry](https://github.com/sandeepmistry)) | Linux | Disconnects if pair key is not written to quickly, cannot write to handle without response on OS X | [npm](https://npmjs.org/package/bluetooth-bulb), [src](https://github.com/sandeepmistry/node-bluetooth-bulb) | [@mrose17](https://github.com/mrose17) |
 | [blukii](http://www.blukii.com/de/) | None (reverse engineered from SDK by [@sandeepmistry](https://github.com/sandeepmistry)) | OS X, Linux | Work in progress | [src](https://github.com/sandeepmistry/node-blukii) | [@mrose17](https://github.com/mrose17) |
 | [sticknfind](http://www.sticknfind.com) | None | OS X | Work in progress, cannot connect using gatttool on Linux | | [@mrose17](https://github.com/mrose17) |
+| [tōd](http://www.todhq.com) | [Some open sourced](http://opentod.org) | OS X, Linux | Work in progress, automatically disconnects after timeout | [src](https://github.com/sandeepmistry/node-tod) | [@sandeepmistry](https://github.com/sandeepmistry) |
 
 
 # Wish list
