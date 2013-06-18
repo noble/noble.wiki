@@ -1,3 +1,3 @@
 Welcome to the noble wiki!
 
-* [Compatible devices](Compatible-devices)
+* [Compatible devices](wiki/Compatible-devices)
