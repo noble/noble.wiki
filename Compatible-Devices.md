@@ -19,8 +19,8 @@
 
 ## Linux
 
-| Device | USB ID | Sponsored/supplied by |
-| ------ | ------ | --------------------- |
+| Device | USB ID |
+| ------ | ------ |
 | [Monoprice USB Bluetooth™ v4.0 USB Dongle](http://www.monoprice.com/products/product.asp?c_id=103&cp_id=10308&cs_id=1030801&p_id=9386&seq=1&format=2) | 0a5c:21e8 |
 | [IOGear Bluetooth 4.0 USB Micro Adapter (GBU521)](http://www.iogear.com/product/GBU521/) | 0a5c:21e8 |
 | [Kinivo BTD-400 Bluetooth 4.0 USB adapter](http://www.kinivo.com/Kinivo-BTD-400-Bluetooth-4-0-Adapter/dp/B007Q45EF4) | 0a5c:21e8 |
