@@ -17,6 +17,12 @@
 
 # Bluetooth 4.0 USB Adapters
 
+## OS X
+
+| Device | USB ID |
+| ------ | ------ |
+| [Bluetooth Smart USB Dongle](http://store.punchthrough.com/collections/all/products/bluetooth-smart-usb-dongle-mac-osx-compatible) | ? |
+
 ## Linux
 
 | Device | USB ID |
