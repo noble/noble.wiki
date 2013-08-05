@@ -7,8 +7,8 @@
 | [RoboSmart Light Bulb](http://www.indiegogo.com/projects/robosmart-light-bulb-the-intelligent-wireless-led-bulb) | [Supplied by manufacturer](mailto:support@smarthome-labs.com) | OS X, Linux | Still has undocumented services/characteristics| [npm](https://npmjs.org/package/robosmart), [src](https://github.com/sandeepmistry/node-robosmart) |
 | [BlueClick Bluetooth Bulb](http://www.bluebulb.com) | None (reverse engineered from app by [@sandeepmistry](https://github.com/sandeepmistry)) | Linux | Disconnects if pair key is not written to quickly, cannot write to handle without response on OS X | [npm](https://npmjs.org/package/bluetooth-bulb), [src](https://github.com/sandeepmistry/node-bluetooth-bulb) |
 | [blukii](http://www.blukii.com/de/) | None (reverse engineered from SDK by [@sandeepmistry](https://github.com/sandeepmistry)) | OS X, Linux | Work in progress | [src](https://github.com/sandeepmistry/node-blukii) |
-| [sticknfind](http://www.sticknfind.com) | None | OS X | Work in progress, cannot connect using gatttool on Linux | | [@mrose17](https://github.com/mrose17) |
-| [tōd](http://www.todhq.com) | [Some open sourced](http://opentod.org) | OS X, Linux | Automatically disconnects after timeout | [src](https://github.com/sandeepmistry/node-tod) |
+| [sticknfind](http://www.sticknfind.com) | None | OS X | Work in progress, cannot connect using gatttool on Linux |
+| [tōd](http://www.todhq.com) | [Some open sourced](http://opentod.org) | OS X, Linux | Automatically disconnects after timeout | [npm](https://npmjs.org/package/tod), [src](https://github.com/sandeepmistry/node-tod)  |
 
 
 # Wish list
