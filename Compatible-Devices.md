@@ -31,3 +31,4 @@
 | [IOGear Bluetooth 4.0 USB Micro Adapter (GBU521)](http://www.iogear.com/product/GBU521/) | 0a5c:21e8 |
 | [Kinivo BTD-400 Bluetooth 4.0 USB adapter](http://www.kinivo.com/Kinivo-BTD-400-Bluetooth-4-0-Adapter/dp/B007Q45EF4) | 0a5c:21e8 |
 [Kensington USB Bluetooth™ v4.0 USB Dongle](http://www.kensington.com/kensington/fr/be/p/1505/K33956EU/adaptateur-usb-bluetooth%C2%AE%C2%A04-0.aspx)| 0a5c:21e8 |
+|[Plugable USB-BT4LE Bluetooth 4.0 USB Adapter](http://plugable.com/products/usb-bt4le)|0a5c:21e8|
