@@ -7,4 +7,4 @@
 | tod | \<unique ID\> | 180f, 6a8730836c064dfabb5469b2240f9e9f |
 | StickNFind | \<configured name or random 3 digits\> | bec26202a8d84a9480fc9ac1de37daa6 |
 | Hone | Hone | 1802 |
-| Fitbit | undefined | adabfb006e7d4601bda2bffaa68956ba |
+| Fitbit one? | undefined | adabfb006e7d4601bda2bffaa68956ba |
