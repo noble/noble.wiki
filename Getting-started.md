@@ -81,6 +81,18 @@ __Options on ```startScanning```__
       });
     });
 
+### Disconnecting a peripheral
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        
+        peripheral.disconnect(function(error) {
+           console.log('disconnected from peripheral: ' + peripheral.uuid);
+        });
+      });
+    });
+
 ### Discovering a peripheral's services
 
 __Discovering all services__
@@ -193,6 +205,34 @@ Example of writing 0x01 to [Alert Level](https://developer.bluetooth.org/gatt/ch
             // false if for write without response
             alertLevelCharacteristic.write(new Buffer([0x01]), false, function(error) {
               console.log('set alert level to mid (1)'));
+            });
+          });
+        });
+      });
+    });
+
+### Getting notified on characteristic value change
+
+Example of getting notified of [Battery Level](https://developer.bluetooth.org/gatt/characteristics/Pages/CharacteristicViewer.aspx?u=org.bluetooth.characteristic.battery_level.xml) change
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(['180f'], function(error, services) {
+          var batteryService = services[0];
+          console.log('discoveredBatter service');
+
+          batteryService.discoverCharacteristics(['2a19'], function(error, characteristics) {
+            var batteryLevelCharacteristic = characteristics[0];
+            console.log('discovered Battery Level characteristic');
+
+            batteryLevelCharacteristic.on('read', function(data, isNotification) {
+              console.log('battery level is now: ', data.readUInt8(0) + '%');
+            });
+
+            // true to enable notify
+            batteryLevelCharacteristic.notify(true, function(error) {
+              console.log('battery level notification on'));
             });
           });
         });
