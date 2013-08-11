@@ -33,6 +33,8 @@ If you don't have BlueZ 4.101 installed:
 
 ## Usage
 
+See [examples](../tree/master/examples) for more examples.
+
 ### Include/import
 
     var noble = require('noble');
@@ -63,8 +65,90 @@ If you don't have BlueZ 4.101 installed:
   
 __Options on ```startScanning```__
 
-    var serviceUuids = ['<service uuid>', ...]; // only scan for devices advertising these service UUID's (default or empty array => any peripherals
-    var allowDuplicates = true; // allow duplicate peripheral to be returned (default false)  
+    // only scan for devices advertising these service UUID's (default or empty array => any peripherals
+    var serviceUuids = ['<service uuid>', ...]; 
+    
+    // allow duplicate peripheral to be returned (default false) on discovery event
+    var allowDuplicates = true; 
 
     noble.startScanning(serviceUuids, allowDuplicates);
 
+### Connecting to a peripheral
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+      });
+    });
+
+### Discovering a peripheral's services
+
+__Discovering all services__
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(null, function(error, services) {
+          console.log('discovered the following services:');
+          for (var i in services) {
+            console.log('  ' + i + ' uuid: ' + services[i].uuid);
+          }
+        });
+      });
+    });
+
+__Discovering a particular service UUID__
+
+Example of only discovering [device information service](https://developer.bluetooth.org/gatt/services/Pages/ServiceViewer.aspx?u=org.bluetooth.service.device_information.xml)
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(['180a], function(error, services) {
+          var deviceInformationService = services[0];
+
+          ...
+        });
+      });
+    });
+
+### Discovering service characteristics
+
+__Discovering all service characteristics__
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(['180a], function(error, services) {
+          var deviceInformationService = services[0];
+          console.log('discovered device information service');
+
+          deviceInformationService.discoverCharacteristics(null, function(error, characteristics) {
+            console.log('discovered the following characteristics:');
+            for (var i in characteristics) {
+              console.log('  ' + i + ' uuid: ' + characteristics[i].uuid);
+            }
+          });
+        });
+      });
+    });
+
+__Discovering a particular service characteristics__
+
+Example of only discovering [manufacturer name string characteristic](https://developer.bluetooth.org/gatt/characteristics/Pages/CharacteristicViewer.aspx?u=org.bluetooth.characteristic.manufacturer_name_string.xml)
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(['180a], function(error, services) {
+          var deviceInformationService = services[0];
+          console.log('discovered device information service');
+
+          deviceInformationService.discoverCharacteristics(['0x2a29'], function(error, characteristics) {
+            var manufacturerNameCharacteristic = characteristics[0];
+
+            ...
+          });
+        });
+      });
+    });
