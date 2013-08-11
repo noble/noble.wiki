@@ -144,10 +144,56 @@ Example of only discovering [manufacturer name string characteristic](https://de
           var deviceInformationService = services[0];
           console.log('discovered device information service');
 
-          deviceInformationService.discoverCharacteristics(['0x2a29'], function(error, characteristics) {
+          deviceInformationService.discoverCharacteristics(['2a29'], function(error, characteristics) {
             var manufacturerNameCharacteristic = characteristics[0];
 
             ...
+          });
+        });
+      });
+    });
+
+### Reading a characteristic
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(['180a], function(error, services) {
+          var deviceInformationService = services[0];
+          console.log('discovered device information service');
+
+          deviceInformationService.discoverCharacteristics(['2a29'], function(error, characteristics) {
+            var manufacturerNameCharacteristic = characteristics[0];
+            console.log('discovered manufacturer name characteristic');
+
+            manufacturerNameCharacteristic.read(function(error, data) {
+              // data is a buffer
+              console.log('manufacture name is: ' + data.toString('utf8'));
+            });
+          });
+        });
+      });
+    });
+
+### Writing a characteristic
+
+Example of writing 0x01 to [Alert Level](https://developer.bluetooth.org/gatt/characteristics/Pages/CharacteristicViewer.aspx?u=org.bluetooth.characteristic.alert_level.xml)
+
+    noble.on('discover', function(peripheral) {
+      peripheral.connect(function(error) {
+        console.log('connected to peripheral: ' + peripheral.uuid);
+        peripheral.discoverServices(['1802'], function(error, services) {
+          var immediateAlertService = services[0];
+          console.log('discovered Immediate Alert service');
+
+          immediateAlertService.discoverCharacteristics(['2a06'], function(error, characteristics) {
+            var alertLevelCharacteristic = characteristics[0];
+            console.log('discovered Alert Level characteristic');
+
+            // false if for write without response
+            alertLevelCharacteristic.write(new Buffer([0x01]), false, function(error) {
+              console.log('set alert level to mid (1)'));
+            });
           });
         });
       });
