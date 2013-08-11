@@ -33,7 +33,7 @@ If you don't have BlueZ 4.101 installed:
 
 ## Usage
 
-See [examples](../tree/master/examples) for more examples.
+See [Readme](../tree/master/README.md) and [examples](../tree/master/examples) for more info.
 
 ### Include/import
 
