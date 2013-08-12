@@ -11,3 +11,5 @@
 | COOKOO watch | COOKOO watch | 1802, 180a, 4b455254747211e1a5750002a5d58001 |
 | MetaWatch | MetaWatch 08 | 8880 |
 | Philips InRange | Philips AEA1000 | 1802, 1803 |
+
+To add new values: run this [gist](https://gist.github.com/sandeepmistry/6183917)
