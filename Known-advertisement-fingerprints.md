@@ -12,4 +12,4 @@
 | MetaWatch | MetaWatch 08 | 8880 |
 | Philips InRange | Philips AEA1000 | 1802, 1803 |
 
-To add new values: run this [gist](https://gist.github.com/sandeepmistry/6183917)
+To add new values: run [advertisement-discovery.js](../blob/master/examples/advertisement-discovery.js)
