@@ -8,7 +8,7 @@
 | StickNFind | \<configured name or random 3 digits\> | bec26202a8d84a9480fc9ac1de37daa6 |
 | Hone | Hone | 1802 |
 | Fitbit Flex | undefined | adabfb006e7d4601bda2bffaa68956ba |
-| COOKOO watch | COOKOO watch | 1802, 180a, 4b455254747211e1a5750002a5d58001 |
+| COOKOO watch | COOKOO watch | 1802, 180a or 4b455254747211e1a5750002a5d58001 |
 | MetaWatch | MetaWatch 08 | 8880 |
 | Philips InRange | Philips AEA1000 | 1802, 1803 |
 
