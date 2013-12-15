@@ -11,5 +11,8 @@
 | COOKOO watch | COOKOO watch | 1802, 180a or 4b455254747211e1a5750002a5d58001 |
 | MetaWatch | MetaWatch 08 | 8880 |
 | Philips InRange | Philips AEA1000 | 1802, 1803 |
+| Sensordrone | Sensordrone | |
+| Parrot Flower Power| Flower power <id - 4 hex digits> | 39e1fa0084a811e2afba0002a5d5c51b |
+| tabu Lumen | iSmartLight Bough | fff0 |
 
 To add new values: run [advertisement-discovery.js](../blob/master/examples/advertisement-discovery.js)
