@@ -50,7 +50,7 @@ See [Readme](../tree/master/README.md) and [examples](../tree/master/examples) f
 ### Starting/stopping scanning on adapter state change, and discover event
 
     noble.on('stateChange', function(state) {
-      if (state === 'poweredOn`) {
+      if (state === 'poweredOn') {
         noble.startScanning();
       } else {
         noble.stopScanning();
