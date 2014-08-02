@@ -32,3 +32,4 @@
 | [Kinivo BTD-400 Bluetooth 4.0 USB adapter](http://www.kinivo.com/Kinivo-BTD-400-Bluetooth-4-0-Adapter/dp/B007Q45EF4) | 0a5c:21e8 |
 [Kensington USB Bluetooth™ v4.0 USB Dongle](http://www.kensington.com/kensington/fr/be/p/1505/K33956EU/adaptateur-usb-bluetooth%C2%AE%C2%A04-0.aspx)| 0a5c:21e8 |
 |[Plugable USB-BT4LE Bluetooth 4.0 USB Adapter](http://plugable.com/products/usb-bt4le)|0a5c:21e8|
+|[König Bluetooth4.0 USB2.0 /100m /Micro](http://www.konigelectronic.com/en_us/computer/networking/550426279)|0a12:0001| 
