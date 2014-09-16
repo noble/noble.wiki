@@ -116,7 +116,7 @@ Example of only discovering [device information service](https://developer.bluet
     noble.on('discover', function(peripheral) {
       peripheral.connect(function(error) {
         console.log('connected to peripheral: ' + peripheral.uuid);
-        peripheral.discoverServices(['180a], function(error, services) {
+        peripheral.discoverServices(['180a'], function(error, services) {
           var deviceInformationService = services[0];
 
           ...
@@ -131,7 +131,7 @@ __Discovering all service characteristics__
     noble.on('discover', function(peripheral) {
       peripheral.connect(function(error) {
         console.log('connected to peripheral: ' + peripheral.uuid);
-        peripheral.discoverServices(['180a], function(error, services) {
+        peripheral.discoverServices(['180a'], function(error, services) {
           var deviceInformationService = services[0];
           console.log('discovered device information service');
 
@@ -152,7 +152,7 @@ Example of only discovering [manufacturer name string characteristic](https://de
     noble.on('discover', function(peripheral) {
       peripheral.connect(function(error) {
         console.log('connected to peripheral: ' + peripheral.uuid);
-        peripheral.discoverServices(['180a], function(error, services) {
+        peripheral.discoverServices(['180a'], function(error, services) {
           var deviceInformationService = services[0];
           console.log('discovered device information service');
 
@@ -170,7 +170,7 @@ Example of only discovering [manufacturer name string characteristic](https://de
     noble.on('discover', function(peripheral) {
       peripheral.connect(function(error) {
         console.log('connected to peripheral: ' + peripheral.uuid);
-        peripheral.discoverServices(['180a], function(error, services) {
+        peripheral.discoverServices(['180a'], function(error, services) {
           var deviceInformationService = services[0];
           console.log('discovered device information service');
 
