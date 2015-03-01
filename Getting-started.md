@@ -4,28 +4,20 @@
   * Mac
      * OS X 10.7 or greater
      * with a BLE adapter built in or a [compatible USB Bluetooth 4.0 adapter](Compatible-devices#bluetooth-40-usb-adapters)
+     * Xcode
   * Linux (includes [Raspberry Pi](http://www.raspberrypi.org))
-     * [BlueZ](http://www.bluez.org) 4.101
+     * [BlueZ](http://www.bluez.org) 4.99
      * [Compatible USB Bluetooth 4.0 adapter](Compatible-devices#bluetooth-40-usb-adapters)
+     * Kernel version 3.6 or above
 * A BLE peripheral (see [here](Compatible-devices#ble-devices) for a list of tested devices)
 
 ## Setup Prerequisites
 
 ### node.js ###
 
- [Download](http://nodejs.org/download/) and install.
-
 ### Linux Specific
 
-If you don't have BlueZ 4.101 installed:
-
- 1. Install build dependencies: ```sudo apt-get install libglib2.0-dev libdbus-1-dev libusb-dev libudev-dev libical-dev libreadline-dev```
- 1. Fetch source archive:```wget https://www.kernel.org/pub/linux/bluetooth/bluez-4.101.tar.bz2```
- 1. Extract source archive: ```tar xvjf bluez-4.101.tar.bz2```
- 1. Change directory: ```cd bluez-4.101```
- 1. Configure: ```./configure --disable-systemd```
- 1. Build: ```make```
- 1. Install: ```sudo make install```
+```sudo apt-get install sudo apt-get install bluetooth bluez-utils libbluetooth-dev```
 
 ## Installing
 
