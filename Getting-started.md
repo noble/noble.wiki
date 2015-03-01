@@ -6,7 +6,7 @@
      * with a BLE adapter built in or a [compatible USB Bluetooth 4.0 adapter](Compatible-devices#bluetooth-40-usb-adapters)
      * Xcode
   * Linux (includes [Raspberry Pi](http://www.raspberrypi.org))
-     * [BlueZ](http://www.bluez.org) 4.99
+     * [BlueZ](http://www.bluez.org) 4.99 or above
      * [Compatible USB Bluetooth 4.0 adapter](Compatible-devices#bluetooth-40-usb-adapters)
      * Kernel version 3.6 or above
 * A BLE peripheral (see [here](Compatible-devices#ble-devices) for a list of tested devices)
