@@ -17,7 +17,7 @@
 
 ### Linux Specific
 
-```sudo apt-get install sudo apt-get install bluetooth bluez-utils libbluetooth-dev```
+```sudo apt-get install bluetooth bluez-utils libbluetooth-dev```
 
 ## Installing
 
