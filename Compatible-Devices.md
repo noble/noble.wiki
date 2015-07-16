@@ -34,4 +34,4 @@
 [Kensington USB Bluetooth™ v4.0 USB Dongle](http://www.kensington.com/kensington/fr/be/p/1505/K33956EU/adaptateur-usb-bluetooth%C2%AE%C2%A04-0.aspx)| 0a5c:21e8 |
 |[Plugable USB-BT4LE Bluetooth 4.0 USB Adapter](http://plugable.com/products/usb-bt4le)|0a5c:21e8|
 |[König Bluetooth4.0 USB2.0 /100m /Micro](http://www.konigelectronic.com/en_us/computer/networking/550426279)|0a12:0001| 
-|[Trust Bluetooth 4.0 Adapter](http://www.trust.com/en/all-products/18187-bluetooth-40-adapter)|0a12:0001|Cambridge Silicon Radio, Ltd Bluetooth Dongle (HCI mode)|
+|[Trust Bluetooth 4.0 Adapter](http://www.trust.com/en/all-products/18187-bluetooth-40-adapter) or [LogiLink BT0015 USB bluetooth V4.0 EDR Class1 Micro](http://www.amazon.de/gp/product/B0096Y2HFW/) and some more.|0a12:0001|Cambridge Silicon Radio, Ltd Bluetooth Dongle (HCI mode)|
