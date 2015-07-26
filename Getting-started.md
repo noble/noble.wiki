@@ -194,8 +194,8 @@ Example of writing 0x01 to [Alert Level](https://developer.bluetooth.org/gatt/ch
             var alertLevelCharacteristic = characteristics[0];
             console.log('discovered Alert Level characteristic');
 
-            // false if for write without response
-            alertLevelCharacteristic.write(new Buffer([0x01]), false, function(error) {
+            // true if for write without response
+            alertLevelCharacteristic.write(new Buffer([0x01]), true, function(error) {
               console.log('set alert level to mid (1)'));
             });
           });
