@@ -224,7 +224,7 @@ Example of getting notified of [Battery Level](https://developer.bluetooth.org/g
 
             // true to enable notify
             batteryLevelCharacteristic.notify(true, function(error) {
-              console.log('battery level notification on'));
+              console.log('battery level notification on');
             });
           });
         });
