@@ -22,7 +22,7 @@
 
 | Device | USB ID | Notes |
 | ------ | ------ | ----- |
-|[Digitus Tiny USB Adapter](http://www.monoprice.com/Productc_id=103&cp_id=10308&cs_id=1030801&p_id=9386&seq=1&format=2)|?|Chipset: CSR8510A10|
+|[Digitus Tiny USB Adapter](http://www.digitus.info/produkte/netzwerk/bluetoothr/r-bluetoothr-40-tiny-usb-adapter-dn-30210/)|?|Chipset: CSR8510A10|
 ## OS X
 
 | Device | USB ID |
