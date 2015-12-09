@@ -22,7 +22,7 @@
 
 | Device | USB ID | Notes |
 | ------ | ------ | ----- |
-
+|Digitus Tiny USB Adapter|?|Chipset: CSR8510A10|
 ## OS X
 
 | Device | USB ID |
