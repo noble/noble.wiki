@@ -18,6 +18,11 @@
 
 # Bluetooth 4.0 USB Adapters
 
+## Windows 7 and 8.1
+
+| Device | USB ID | Notes |
+| ------ | ------ | ----- |
+
 ## OS X
 
 | Device | USB ID |
