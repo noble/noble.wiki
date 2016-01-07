@@ -1,6 +1,11 @@
 ## What you need
 
 * A BLE equipped computer
+  * Windows
+     * Tested on Windows 7 and 8.1
+     * (will probably also work on Windows XP, Vista, 8.0 and 10)
+     * BLE adapter plugged in USB 2.0 or USB 3.0 (both tested)
+     * Texteditor (e.g. Sublime Text)
   * Mac
      * OS X 10.7 or greater
      * with a BLE adapter built in or a [compatible USB Bluetooth 4.0 adapter](Compatible-devices#bluetooth-40-usb-adapters)
