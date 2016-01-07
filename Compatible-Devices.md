@@ -10,7 +10,7 @@
 | [sticknfind](http://www.sticknfind.com) | None | OS X | Work in progress, cannot connect using gatttool on Linux |
 | [tōd](http://www.todhq.com) | [Some open sourced](http://opentod.org) | OS X, Linux | Automatically disconnects after timeout | [npm](https://npmjs.org/package/tod), [src](https://github.com/sandeepmistry/node-tod)  |
 | [mipow playbulb](http://www.playbulb.com/en/index.html) | https://github.com/Phhere/Playbulb| Linux |
-| [Onyx beacon](http://www.onyxbeacon.com/) | https://github.com/Phhere/Playbulb| Windows 7 and 8.1|
+| [Onyx beacon](http://www.onyxbeacon.com/) | None (extended the "enter-exit.js" example)| Windows 7 and 8.1|The beacon configuration is a little bit strange|
 
 
 # Wish list
