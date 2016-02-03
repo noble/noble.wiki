@@ -24,6 +24,7 @@
 | Device | USB ID | Notes |
 | ------ | ------ | ----- |
 |[Digitus Tiny USB Adapter](http://www.digitus.info/produkte/netzwerk/bluetoothr/r-bluetoothr-40-tiny-usb-adapter-dn-30210/)|?|Chipset: CSR8510A10|
+|[LogiLink BT0015 USB bluetooth V4.0 EDR Class1 Micro](http://www.amazon.de/gp/product/B0096Y2HFW/)|0a12:0001|Cambridge Silicon Radio, Ltd Bluetooth Dongle (HCI mode)|
 ## OS X
 
 | Device | USB ID |
