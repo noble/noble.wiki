@@ -14,6 +14,7 @@
 
 # Wish list
 
+* Silicon Labs Thunderboard Sense sensor
 * TBD
 
 # Bluetooth 4.0 USB Adapters
