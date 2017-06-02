@@ -3,6 +3,7 @@
 * A BLE equipped computer
   * Windows
      * Tested on Windows 7 and 8.1
+     * On Windows 7 you need .NET-Framework 4.5.1
      * (will probably also work on Windows XP, Vista, 8.0 and 10)
      * BLE adapter plugged in USB 2.0 or USB 3.0 (both tested)
      * Texteditor (e.g. Sublime Text)
