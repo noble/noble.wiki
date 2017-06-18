@@ -21,4 +21,6 @@ That's it.
 * Create a new project from template
 
 It should look something like this:
+![node project](https://drive.google.com/file/d/0B55cC50M31_8ek9weWZkbV9CTDQ/view)
 
+Let's start from scratch and create a _"Blank node.js Console Application"_
