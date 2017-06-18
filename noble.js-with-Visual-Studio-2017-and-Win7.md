@@ -21,7 +21,7 @@ That's it.
 * Create a new project from template
 
 It should look something like this:
-[[/images/NewNodeProject.png|ALT TEXT]]
+[screenshot](/images/NewNodeProject.png)
 
 
 Let's start from scratch and create a _"Blank node.js Console Application"_
