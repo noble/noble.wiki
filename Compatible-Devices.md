@@ -29,7 +29,7 @@
 
 | Device | USB ID |
 | ------ | ------ |
-| ??? | ? |
+| Built-In Broadcom 20702B0 | 05AC:8289 |
 
 ## Linux
 
