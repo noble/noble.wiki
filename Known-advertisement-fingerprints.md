@@ -14,5 +14,6 @@
 | Sensordrone | Sensordrone | |
 | Parrot Flower Power| Flower power <id - 4 hex digits> | 39e1fa0084a811e2afba0002a5d5c51b |
 | tabu Lumen | iSmartLight Bough | fff0 |
+| Xiaomi BLE Device | MJ_HT_V1 | fe95 |
 
 To add new values: run [advertisement-discovery.js](../blob/master/examples/advertisement-discovery.js)
