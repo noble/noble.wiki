@@ -1,6 +1,6 @@
 | Device | Advertised Local Name | Advertised Service UUID's |
 | ------ | --------------------- | ------------------------- |
-| TI SensorTag | SensorTag | |
+| TI SensorTag | SensorTag | aa80|
 | RoboSmart Light Bulb | \<configured name\> | ff10, ff20 |
 | Bluetooth Bulb | Bluetooth Bulb | 1800, 426c7565746f6f74682042756c620000 |
 | blukii | blukii BTS1.0 \<BT address\> | |
