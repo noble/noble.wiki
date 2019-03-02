@@ -71,6 +71,8 @@ __Options on ```startScanning```__
 
     noble.startScanning(serviceUuids, allowDuplicates);
 
+Note that in order to get advertising information in BLE scan responses, you must set `allowDuplicates` to `true`.
+
 ### Connecting to a peripheral
 
     noble.on('discover', function(peripheral) {
